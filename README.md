@@ -94,9 +94,9 @@ Nhóm sử dụng **Fishbone Diagram** và **Stakeholder Power/Interest Grid** �
 ```
 business-analysis-electric-vehicle/
 ├── README.md
-├── [BA] NHÓM 4.docx          # Báo cáo đầy đủ
-├── DIAGRAMS/                  # Các sơ đồ Use Case, ERD, Class Diagram
-└── PICTURES/                  # Hình ảnh prototype website
+├── Report Business Analysis Electric Vehicles.pdf         # Báo cáo đầy đủ
+├── DIAGRAMS/                                              # Các sơ đồ Use Case, ERD, Class Diagram
+└── PICTURES/                                              # Hình ảnh prototype website
 
 ```
 
